@@ -66,4 +66,3 @@ Open `index.html` in any browser.
 - Email: ranay6342@gmail.com
 - LinkedIn: [linkedin.com/in/rana-yashkumar-81107b42b](https://www.linkedin.com/in/rana-yashkumar-81107b42b)
 - GitHub: [github.com/Itzyash242](https://github.com/Itzyash242)
-- All projects: [github.com/Itzyash242?tab=repositories](https://github.com/Itzyash242?tab=repositories)
