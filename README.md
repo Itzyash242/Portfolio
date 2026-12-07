@@ -37,7 +37,6 @@ Fresher / Entry-Level, open to roles in:
 | [CodeCrack](https://github.com/Itzyash242/CodeCrack) | PHP, MySQL, JavaScript, HTML5, CSS3 |
 | [TeamHub](https://github.com/Itzyash242/TeamHub) | PHP, MySQL, HTML5, CSS3 |
 | [ExpenseTracker](https://github.com/Itzyash242/ExpenseTracker-) | HTML5, CSS3, JavaScript |
-| [MyProfile](https://github.com/Itzyash242/MyProfile) | HTML5, CSS3, JavaScript |
 
 ## Tech used for this site
 
