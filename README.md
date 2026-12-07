@@ -18,7 +18,7 @@ Fresher / Entry-Level, open to roles in:
 ## Sections
 
 - Header (name, Fresher / Entry-Level, education, roles, resume download, key facts, contact)
-- Professional Summary
+- Summary
 - Technical Skills & Soft Skills
 - Projects (with key numbers and source links)
 - Internships
