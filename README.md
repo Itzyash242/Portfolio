@@ -2,7 +2,6 @@
 
 Personal portfolio website of **Rana Yashkumar**, Computer Engineering diploma holder (8.02 CGPA) and B.Tech CSE student (lateral entry, 2nd year) from Vadodara, Gujarat, India.
 
-# Live On: https://portfolio-livee.netlify.app
 
 ## About
 
